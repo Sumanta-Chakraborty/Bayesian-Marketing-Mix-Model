@@ -1,0 +1,37 @@
+MODEL CHECKS
+  Divergences: 0 (want 0)
+  Max R-hat: 1.007 (want below 1.01)
+  Min effective sample size: 780 (want above 400)
+  R-squared: 0.90   MAPE: 3.6%
+
+ROAS BY CHANNEL
+  Media drives 97% of sales; overall ROAS 9.0
+            Total spend  Sales driven  Share of media sales   ROAS  ROAS low  ROAS high  Marginal ROAS
+Instagram    11440220.0  1.295834e+08                  0.28  11.33      9.77      12.90           3.51
+Google Ads   12024860.0  1.363833e+08                  0.29  11.34      9.90      12.78           4.72
+TV            7870450.0  5.240874e+07                  0.11   6.66      4.48       9.12           5.71
+YouTube       5989090.0  2.174844e+07                  0.05   3.63      1.16       6.54           3.22
+Newspaper     1069650.0  1.750225e+07                  0.04  16.36      7.36      27.82          12.87
+Influencer    4706220.0  3.780184e+07                  0.08   8.03      5.47      10.77           5.90
+OTT           9180190.0  7.525566e+07                  0.16   8.20      6.57      10.00           6.06
+
+BUDGET OPTIMISATION
+            Current weekly  New weekly  Change %
+Instagram          54738.0     48066.0     -12.0
+Google Ads         57535.0     55998.0      -3.0
+TV                 37658.0     46678.0      24.0
+YouTube            28656.0     14328.0     -50.0
+Newspaper           5118.0      7677.0      50.0
+Influencer         22518.0     25487.0      13.0
+OTT                43924.0     51912.0      18.0
+  Expected gain over 12 weeks: 601,566 (1.9% more media-driven sales)
+  95% interval: -56,031 to 1,246,850
+  Probability the new mix is better: 97%
+
+BUDGET SCENARIOS (best mix at each budget)
+ Budget factor  Weekly budget  Weekly media sales  ROAS
+           0.6      150088.08          2050227.70 13.66
+           0.8      200117.44          2401398.15 12.00
+           1.0      250146.79          2675065.02 10.69
+           1.2      300176.15          2888327.68  9.62
+           1.5      375220.19          3137730.86  8.36
